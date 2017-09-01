@@ -1,13 +1,12 @@
-This is like BASIC language.
-source ex.
-$a=75
-!a
-@c
-!c
-&
-#
-end
-.
+This is like BASIC language.  
+source ex.  
+$a=75  
+!a  
+@c  
+!c  
+&  
+#  
+end  
 $ is assignment ONLY integer.  
 ! is print number.  
 @ is random number.  
